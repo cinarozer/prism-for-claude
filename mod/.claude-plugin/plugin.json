@@ -1,0 +1,7 @@
+{
+  "name": "prism-meters",
+  "version": "0.1.0",
+  "author": { "name": "cinarozer" },
+  "description": "Usage of your other Claude accounts and ChatGPT, beside the message box",
+  "types": "./types/index.d.ts"
+}
